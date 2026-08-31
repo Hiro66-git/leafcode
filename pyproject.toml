@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "leafcode"
+version = "0.1.0"
+description = "A structured terminal AI coding assistant powered by Groq Cloud"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "groq>=0.11.0",
+    "rich>=13.7.0",
+    "prompt_toolkit>=3.0.43",
+    "python-dotenv>=1.0.0",
+]
+
+[project.scripts]
+leafcode = "leafcode.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
